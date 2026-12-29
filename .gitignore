@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+node_modules/
+planned-toolpath.json
+.cncrc
+.env
+.env.*
+*.log
+*.nc
+*.gcode
+*.tar.gz
